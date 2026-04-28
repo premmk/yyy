@@ -1,0 +1,9 @@
+﻿warehouse_id,warehouse_name,location_city,state,country,warehouse_type,capacity_units,manager_name,active_status
+301,Central Warehouse,Mumbai,Maharashtra,India,Central,15000,Rajesh Kulkarni,Yes
+302,South Warehouse,Bangalore,Karnataka,India,Regional,12000,Suresh Iyer,Yes
+303,North Warehouse,Delhi,Delhi,India,Regional,10000,Anil Sharma,Yes
+304,West Warehouse,Ahmedabad,Gujarat,India,Regional,9000,Mehul Patel,Yes
+305,East Warehouse,Kolkata,West Bengal,India,Regional,8500,Arindam Ghosh,Yes
+306,Secondary Mumbai Warehouse,Navi Mumbai,Maharashtra,India,Overflow,6000,Prakash More,Yes
+307,IT Equipment Warehouse,Hyderabad,Telangana,India,Specialized,7000,Vikram Reddy,Yes
+308,AV & Security Warehouse,Gurgaon,Haryana,India,Specialized,6500,Nitin Gupta,Yes
